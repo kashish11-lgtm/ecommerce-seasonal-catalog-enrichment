@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-seasonal-catalog-enrichment",
+  "owner": { "name": "Kashish Gangesaria" },
+  "plugins": [
+    {
+      "name": "ecommerce-seasonal-catalog-enrichment",
+      "source": "./",
+      "description": "Keeps marketplace listings ready for seasons, festivals and sales: daily research, an approval sheet, and approved text-only changes applied in the seller portal."
+    }
+  ]
+}
