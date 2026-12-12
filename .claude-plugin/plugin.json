@@ -1,5 +1,6 @@
 {
   "name": "ecommerce-seasonal-catalog-enrichment",
+  "displayName": "E-commerce Seasonal Catalog Enrichment",
   "version": "0.10.0",
   "description": "E-commerce seasonal catalog enrichment: set up once, then a daily loop – researches seasons, events, platform campaigns and shopper searches for any marketplace and country, proposes title/description/bullet improvements (product facts locked), emails an approval link, applies approved changes in the seller portal and finds new SKUs and brands.",
   "author": {
@@ -18,5 +19,6 @@
   ],
   "homepage": "https://kashish11-lgtm.github.io/",
   "repository": "https://github.com/kashish11-lgtm/ecommerce-seasonal-catalog-enrichment",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://kashish11-lgtm.github.io/"
 }
