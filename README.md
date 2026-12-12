@@ -34,6 +34,15 @@ Works for **sellers, brand managers, category managers and agencies**, on **any 
 2. **Every morning (cloud – laptop can be off):** research → new proposals in your sheet → email with the link.
 3. **During the day (laptop on, browser signed in):** approved changes applied and verified; new SKUs/brands discovered.
 
+## Where your data goes
+
+The plugin has no server or database of its own, and its author never receives your data. It only works inside your own accounts:
+
+- **Your seller or brand portals** (any platform you name): it reads your listings and, after a named approval, updates their text.
+- **Your approval sheet**: proposals, approvals and the change log are kept in a sheet you own.
+- **Your email**: the daily summary and approval link go to the recipients you choose. Their names and email addresses are saved in your sheet and your scheduled tasks.
+- **Public websites**: it reads public pages (marketplaces, competitors, Google search) to research seasons and search demand; it sends them only search terms, never your data.
+
 ## Install
 
 **Claude Code**
