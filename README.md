@@ -24,7 +24,7 @@ Works for **sellers, brand managers, category managers and agencies**, on **any 
 ## What it never does
 
 - Change images, prices, stock or offers.
-- Change product facts – size, weight, material, colour, pack count, specs stay exactly as they are. A built-in gate ([`integrity_check.py`](skills/seasonal-catalog-enrichment/scripts/integrity_check.py)) blocks any proposal that adds or alters a number, colour, material or claim word ("best", "No.1", "guaranteed"…).
+- Change product facts – size, weight, material, colour, pack count, specs stay exactly as they are. A built-in integrity check ([rules](skills/seasonal-catalog-enrichment/references/content-integrity.md)) blocks any proposal that adds or alters a number, colour, material or claim word ("best", "No.1", "guaranteed"…).
 - Go live without a named approval.
 - Type passwords or OTPs, answer tax/legal/account pop-ups, or switch to an account or project you didn't name.
 
@@ -56,14 +56,9 @@ skills/seasonal-catalog-enrichment/
   SKILL.md                setup flow and daily loop
   references/             daily operations, research playbook, channel profiles,
                           content-integrity rules, approval system
-  scripts/
-    integrity_check.py    the content gate (PASS / WARN / FAIL per proposal)
-    scope_catalog.py      profile, filter and cross-store coverage of catalog exports
 agents/
   channel-enrichment-agent.md   one agent per platform × country
 ```
-
-The Python scripts need `pandas` (and `openpyxl` for .xlsx files).
 
 ## Need help?
 

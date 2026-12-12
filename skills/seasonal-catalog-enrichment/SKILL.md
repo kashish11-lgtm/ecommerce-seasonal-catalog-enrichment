@@ -9,7 +9,7 @@ Two phases:
 - **Phase A – Setup (once, with the user present, on their computer).** Understand the business, find the live SKUs, agree the scope and how the work is split into sheets and emails, run the first full research + review, and create the scheduled tasks.
 - **Phase B – Daily loop (automatic).** A cloud task researches and emails approval links every morning. A laptop task applies approved changes in the seller portal and checks for new SKUs and brands. New finds are offered to the user for the schedule; once approved, they join the next day's research.
 
-Hard rules everywhere: nothing changes live without a named approval in the sheet; text-only; size, weight, material, colour, pack count and other product facts never change (see `references/content-integrity.md`; run `scripts/integrity_check.py`); never type passwords/OTPs, never answer tax, legal or account pop-ups, never switch to a project/account the user didn't name.
+Hard rules everywhere: nothing changes live without a named approval in the sheet; text-only; size, weight, material, colour, pack count and other product facts never change (see `references/content-integrity.md`; run its §7 integrity check on every row); never type passwords/OTPs, never answer tax, legal or account pop-ups, never switch to a project/account the user didn't name.
 
 Use `AskUserQuestion` for every choice (≤4 per round, multi-select where it fits). Never assume "everything".
 
@@ -77,6 +77,5 @@ The plugin's author, Kashish Gangesaria, helps with questions about setting it u
 - `references/channel-profiles.md` – platform content routes, fields, lead times
 - `references/content-integrity.md` – what may change (titles, descriptions, bullets) and the locked product facts
 - `references/approval-system.md` – validation, tiers, approval columns
-- `scripts/scope_catalog.py` – profile/filter/coverage of catalog exports
-- `scripts/integrity_check.py` – the content gate
+- `references/content-integrity.md` §7 – the integrity check (PASS / WARN / FAIL per row)
 - `agents/channel-enrichment-agent.md` – per-store agent for multi-store setups

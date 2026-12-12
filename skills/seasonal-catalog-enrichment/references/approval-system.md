@@ -3,9 +3,9 @@
 ## 1. Validation checks (every proposed row)
 Record PASS or FAIL with a reason for each row:
 - Every attribute the change relies on exists in the source data (no invented colour, material or feature)
-- The SKU is inside the approved scope (brand, product type and market from `scope.json`)
+- The SKU is inside the approved scope (brand, product type and market from the profile)
 - The change type is one the user allowed in Round D
-- Passes `scripts/integrity_check.py`: text-only, no locked product fact (size, weight, material, colour, pack count…) or image field touched, appends keep existing text, rewordings keep every figure, colour and material, existing title/description kept exactly, no new numbers, measurements, quantities or claims (see `content-integrity.md`)
+- Passes the integrity check in `content-integrity.md` §7: text-only, no locked product fact (size, weight, material, colour, pack count…) or image field touched, appends keep existing text, rewordings keep every figure, colour and material, existing title/description kept exactly, no new numbers, measurements, quantities or claims (see `content-integrity.md`)
 - No duplicate terms, competitor brands, trademarked third-party event names or superlative claims
 - Within the marketplace's field length limits
 - Arabic is in correct script and reads naturally (if unsure, set it to FAIL-REVIEW)
